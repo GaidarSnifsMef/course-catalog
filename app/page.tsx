@@ -17,7 +17,7 @@ export default async function Home() {
           <span className="text-[#8b0000] dark:text-white">A</span>nd thus, thy quest begins
           </h1>
           <p className="font-cormorant text-2xl text-[#5c3a21] dark:text-[#e8dcb8] mb-12 max-w-2xl mx-auto italic leading-relaxed">
-            "We know what we are, but know not what we may be." <br />
+            &ldquo;We know what we are, but know not what we may be.&rdquo; <br />
             — Peruse our vast archives of arcane engineering and noble arts, curated for the most valiant of scholars.
           </p>
           <div className="flex justify-center gap-6 mt-4">
