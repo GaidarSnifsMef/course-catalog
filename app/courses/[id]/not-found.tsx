@@ -5,7 +5,7 @@ export default function NotFound() {
     <div className="flex flex-col items-center justify-center min-h-[50vh] text-center p-8">
       <h2 className="text-3xl font-bold mb-4 text-zinc-950 dark:text-white">Course not found</h2>
       <p className="text-xl text-zinc-600 dark:text-zinc-400 mb-8">
-        We couldn't find the course you were looking for.
+        We couldn&apos;t find the course you were looking for.
       </p>
       <Link 
         href="/courses"

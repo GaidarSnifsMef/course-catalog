@@ -1,14 +1,8 @@
-import { getCourse, getCourses } from "@/lib/courses";
+import { getCourse } from "@/lib/courses";
 import { notFound } from "next/navigation";
 import LikeButton from "@/components/LikeButton";
+import { EnrollForm } from "@/components/EnrollForm";
 import { Badge } from "@/components/ui/badge";
-
-export async function generateStaticParams() {
-  const courses = await getCourses();
-  return courses.map((course) => ({
-    id: course.id,
-  }));
-}
 
 export default async function CoursePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -81,9 +75,16 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
               Doth this manuscript please thee?
             </span>
             <div className="scale-110">
-              <LikeButton initialLikes={course.likes} />
+              <LikeButton courseId={course.id} initialLikes={course.likes} />
             </div>
           </div>
+          <section className="mt-10 border-t border-dashed border-[#8b7355] dark:border-[#5c3a21] pt-8">
+            <h2 className="font-cinzel text-xl font-bold tracking-wide">Enroll in this course</h2>
+            <p className="mt-2 text-[#5c3a21] dark:text-[#c4a45d]">Add your name to the guild register.</p>
+            <div className="mt-4">
+              <EnrollForm courseId={course.id} />
+            </div>
+          </section>
         </div>
       </div>
     </div>
